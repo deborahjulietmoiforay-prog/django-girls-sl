@@ -77,7 +77,7 @@ require __DIR__ . '/includes/header.php';
   </section>
 
   <aside class="auth-Promo">
-    <img src="assets/hero-banner.jpg" alt="Django Girls Sierra Leone coding community">
+    <img src="assets/hero-banner.svg" alt="Django Girls Sierra Leone coding community">
     <div class="auth-promo-body">
       <h2>Connected with Assignment 1 (AUTH)</h2>
       <p>Our authentication system uses industry-standard security practices—including Bcrypt/Argon2 password hashing, CSRF tokens, prepared PDO statements, and session fixation protection—and connects directly into our community platform.</p>

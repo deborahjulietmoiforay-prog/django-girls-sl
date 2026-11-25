@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Django Girls Sierra Leone coding community illustration">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c4b33"/>
+      <stop offset="100%" stop-color="#073322"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e8457a"/>
+      <stop offset="100%" stop-color="#ff7aa8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="24" fill="url(#bg)"/>
+  <circle cx="670" cy="95" r="110" fill="#e8457a" opacity="0.16"/>
+  <circle cx="110" cy="430" r="130" fill="#e6f3ec" opacity="0.08"/>
+  <rect x="64" y="68" width="672" height="384" rx="18" fill="#ffffff" opacity="0.96"/>
+  <rect x="64" y="68" width="672" height="44" rx="18" fill="#e6f3ec"/>
+  <circle cx="96" cy="90" r="7" fill="#e8457a"/>
+  <circle cx="120" cy="90" r="7" fill="#0c4b33"/>
+  <circle cx="144" cy="90" r="7" fill="#f0b429"/>
+  <text x="180" y="95" font-family="Tahoma, sans-serif" font-size="14" font-weight="bold" fill="#073322">django-girls-sl &bull; Freetown Community Hub</text>
+  <rect x="96" y="142" width="320" height="24" rx="6" fill="#0c4b33"/>
+  <text x="112" y="159" font-family="monospace" font-size="14" fill="#ffffff">def empower_women_in_tech():</text>
+  <rect x="118" y="182" width="298" height="22" rx="6" fill="#fde8ef"/>
+  <text x="132" y="198" font-family="monospace" font-size="13" fill="#82143a">skills = ["Python", "Django", "PHP"]</text>
+  <rect x="118" y="216" width="276" height="22" rx="6" fill="#e6f3ec"/>
+  <text x="132" y="232" font-family="monospace" font-size="13" fill="#073322">return "Build your future in SL!"</text>
+  <rect x="96" y="268" width="180" height="40" rx="10" fill="url(#accent)"/>
+  <text x="122" y="293" font-family="Tahoma, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Join Workshop &rarr;</text>
+  <rect x="456" y="142" width="240" height="270" rx="16" fill="#f6f5f0" stroke="#d6dcd8" stroke-width="2"/>
+  <circle cx="576" cy="218" r="46" fill="#fde8ef" stroke="#e8457a" stroke-width="3"/>
+  <text x="576" y="230" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="34" font-weight="bold" fill="#0c4b33">&lt;/&gt;</text>
+  <text x="576" y="298" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="16" font-weight="bold" fill="#073322">Django Girls SL</text>
+  <text x="576" y="324" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="13" fill="#55635c">Workshops &bull; Mentorship</text>
+  <text x="576" y="346" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="13" fill="#55635c">Freetown, Sierra Leone</text>
+  <rect x="488" y="368" width="176" height="12" rx="6" fill="#d6dcd8"/>
+  <rect x="488" y="368" width="132" height="12" rx="6" fill="#0c4b33"/>
+</svg>

@@ -35,7 +35,7 @@ $previewEvents = $upcomingPreview->fetchAll();
   </div>
   <div class="hero-visual">
     <div class="hero-image-card">
-      <img src="assets/hero-banner.jpg" alt="Women software developers collaborating at Django Girls Sierra Leone in Freetown">
+      <img src="assets/hero-banner.svg" alt="Women software developers collaborating at Django Girls Sierra Leone in Freetown">
       <div class="hero-floating-badge">
         <strong>Freetown Tech Hub</strong>
         <span>Hands-on coding &amp; peer mentorship</span>
@@ -100,7 +100,7 @@ $previewEvents = $upcomingPreview->fetchAll();
 
 <section class="spotlight-banner">
   <div class="spotlight-image">
-    <img src="assets/workshop-banner.jpg" alt="Python and Web Development Mentorship Session">
+    <img src="assets/workshop-banner.svg" alt="Python and Web Development Mentorship Session">
   </div>
   <div class="spotlight-text">
     <span class="eyebrow">Our Mission &amp; Vision</span>

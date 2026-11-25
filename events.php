@@ -54,7 +54,7 @@ require __DIR__ . '/includes/header.php';
     <h1>Events &amp; Coding Workshops</h1>
     <p class="lead" style="margin-bottom:0">Join free hands-on workshops at Limkokwing Lab in Freetown or online. Register in one click and track your participation history below.</p>
   </div>
-  <img src="assets/workshop-banner.jpg" alt="Coding workshop illustration" class="page-hero-img">
+  <img src="assets/workshop-banner.svg" alt="Coding workshop illustration" class="page-hero-img">
 </section>
 
 <div class="filters">

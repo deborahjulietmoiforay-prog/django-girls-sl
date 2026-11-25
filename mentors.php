@@ -50,7 +50,7 @@ require __DIR__ . '/includes/header.php';
     <h1>Mentorship Connections</h1>
     <p class="lead" style="margin-bottom:0">Connect with experienced Sierra Leonean developers and organisers who volunteer to review code, answer questions, and guide your learning journey.</p>
   </div>
-  <img src="assets/hero-banner.jpg" alt="Mentorship session in Freetown" class="page-hero-img">
+  <img src="assets/hero-banner.svg" alt="Mentorship session in Freetown" class="page-hero-img">
 </section>
 
 <?php if ($incoming): ?>

@@ -130,7 +130,7 @@ require __DIR__ . '/includes/header.php';
   </section>
 
   <aside class="auth-Promo">
-    <img src="assets/workshop-banner.jpg" alt="Django Girls Mentorship and Coding Workshop">
+    <img src="assets/workshop-banner.svg" alt="Django Girls Mentorship and Coding Workshop">
     <div class="auth-promo-body">
       <h2>Why join our community?</h2>
       <p>Whether you are writing your very first line of HTML or building full-stack PHP and Django applications, our community supports every step of your journey.</p>
